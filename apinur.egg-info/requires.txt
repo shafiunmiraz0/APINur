@@ -1,0 +1,11 @@
+requests>=2.28.0
+
+[dev]
+flake8>=6.0.0
+pytest-cov>=4.0.0
+pytest>=7.0.0
+responses>=0.23.0
+
+[grpc]
+grpcio-reflection>=1.51.0
+grpcio>=1.51.0
