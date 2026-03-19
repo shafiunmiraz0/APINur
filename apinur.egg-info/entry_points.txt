@@ -1,2 +1,0 @@
-[console_scripts]
-apinur = apinur.cli:main
